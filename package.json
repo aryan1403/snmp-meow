@@ -1,0 +1,10 @@
+{
+  "name": "snmp-scanner",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "net-snmp": "^3.8.0",
+    "ip": "^2.0.0",
+    "p-limit": "^4.0.0"
+  }
+}
